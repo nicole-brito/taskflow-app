@@ -8,6 +8,7 @@ WORKDIR /taskflow
 
 COPY Gemfile* ./
 RUN bundle install
+RUN npm install --global yarn
 
 COPY . .
 
